@@ -1,0 +1,6 @@
+{
+  "name": "CueCast Studio",
+  "description": "OBS-inspired mobile broadcasting studio for scene composition, screen recording, CameraX facecam, audio mixing, local MP4 playback, and secure RTMP/RTMPS streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
